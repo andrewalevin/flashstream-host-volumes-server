@@ -1,0 +1,2 @@
+[console_scripts]
+flashstream-host-volumes-server = flashstream_host_volumes_server.__main__:main

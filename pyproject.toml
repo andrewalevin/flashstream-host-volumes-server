@@ -1,0 +1,29 @@
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flashstream-host-volumes-server"
+version = "0.1.10"
+description = "Cross-platform host service for Flashstream removable drive management"
+requires-python = ">=3.11"
+dependencies = [
+    "click>=8.5.1",
+]
+readme = "README.md"
+
+
+
+[project.scripts]
+flashstream-host-volumes-server = "flashstream_host_volumes_server.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+
+[dependency-groups]
+dev = [
+    "build>=1.2",
+    "twine>=6.0",
+]
